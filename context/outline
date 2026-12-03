@@ -335,6 +335,8 @@
 │   │   └── rationale.md
 │   ├── contact
 │   │   └── _index.md
+│   ├── discussion
+│   │   └── _index.md
 │   ├── instrument
 │   │   ├── _index.md
 │   │   └── red-herrings
@@ -397,6 +399,7 @@
 │   │   ├── 1_epiphany.md
 │   │   ├── 10_zedChain.md
 │   │   ├── 11_review.md
+│   │   ├── 12_bcl.md
 │   │   ├── 2_qt3.md
 │   │   ├── 3_ij.md
 │   │   ├── 4_research.md
@@ -435,6 +438,8 @@
 │   │   ├── list.html
 │   │   ├── single.html
 │   │   └── terms.html
+│   ├── _shortcodes
+│   │   └── giscus.html
 │   ├── 3dc
 │   │   ├── list.html
 │   │   ├── play.html
@@ -782,4 +787,4 @@
 │           └── poc.js
 └── themes
 
-132 directories, 650 files
+134 directories, 653 files
