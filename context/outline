@@ -413,7 +413,10 @@
 │   ├── ssi
 │   │   ├── _index.md
 │   │   └── page1.md
-│   └── start-here.md
+│   ├── start-here.md
+│   └── stories
+│       ├── _index.md
+│       └── choice.md
 ├── context
 │   ├── COMICS-PORTENTS.md
 │   ├── outline
@@ -439,7 +442,8 @@
 │   │   ├── single.html
 │   │   └── terms.html
 │   ├── _shortcodes
-│   │   └── giscus.html
+│   │   ├── giscus.html
+│   │   └── scene.html
 │   ├── 3dc
 │   │   ├── list.html
 │   │   ├── play.html
@@ -465,7 +469,10 @@
 │   ├── qtp
 │   │   ├── list.html
 │   │   └── single.html
-│   └── ssi
+│   ├── ssi
+│   │   ├── list.html
+│   │   └── single.html
+│   └── stories
 │       ├── list.html
 │       └── single.html
 ├── meta
@@ -787,4 +794,4 @@
 │           └── poc.js
 └── themes
 
-134 directories, 653 files
+136 directories, 658 files
