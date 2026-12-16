@@ -1,12 +1,17 @@
 {{ define "main" }}
 
-  <div style="display:flex; gap:2rem;">
+  <div class="section-layout">
 
-    <aside style="width:18rem; flex-shrink:0; font-size:0.9rem;">
+    <aside class="section-sidebar">
       {{ partial "pop/nav.html" . }}
     </aside>
 
-    <section style="flex:1; min-width:0; max-width:70ch;">
+    <details class="mobile-index">
+      <summary>Chapter Index</summary>
+      {{ partial "pop/nav.html" . }}
+    </details>
+
+    <section class="section-content">
       {{ .Content }}
     </section>
 

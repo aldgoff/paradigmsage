@@ -6,7 +6,7 @@ date: "2026-01-05"
 documents:
   discourse:
     title: "Boxes"
-    version: "14"
+    version: "15"
   chapter:
     title: "Paradigms"
     version: "18"
@@ -18,18 +18,18 @@ params:
 **Chapter 1 - Paradigms**
 
 ## Portent
-  Paradigm is a technical term, introduced by Thomas Kuhn in his 
+  Paradigm is a technical term, popularized by Thomas Kuhn in his 
   seminal work *The Structure of Scientific Revolutions*.
   It is derived from the Greek word for pattern.
   The modern idiom is *thinking out of the box*.
-  Many puzzles are paradigm puzzles; opaque until you question the blocking assumption.
+  Many puzzles are paradigm puzzles—opaque until you question the blocking assumption.
   This is a skill which can be developed.
   The great revolutions in science were often paradigm shifts.
   Solving the quantum measurement problem likely requires a paradigm shift.
 
 ## Primary Docs
   **Paradigm Discourse:**  
-  <a href="/assets/pop/act1/PD01-Boxes_14.pdf" target="_blank" rel="noopener">
+  <a href="/assets/pop/act1/PD01-Boxes_15.pdf" target="_blank" rel="noopener">
     Open the *Boxes* discourse in the next tab
   </a>
 
@@ -39,8 +39,8 @@ params:
   </a>
 
 ## Significance
-  Paradigms allow rapid assimilation in stable contexts, they are functionally valid stereotypes.
+  Paradigms allow rapid assimilation in stable contexts; they are functionally valid stereotypes.
   But they hinder understanding in cases where hidden assumptions have become stale.
-  They are hard, but science is uniquely placed to uncover them, and push through to the next one.
-  The new paradigm subsumes the old, and allows easy solution to previously intractable problems.
-  But, you are still in a paradigm, just a larger one - paradigms nest.
+  Recognizing paradigms is hard, but science is uniquely placed to uncover them and push through to the next one.
+  The new paradigm can subsume the old and allow solutions to previously intractable problems.
+
