@@ -39,6 +39,43 @@
     });
   </script>
 
+  <style>
+    .section-layout {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .section-sidebar {
+      width: 13rem;
+      flex-shrink: 0;
+      font-size: 0.9rem;
+    }
+
+    .section-content {
+      flex: 1;
+      min-width: 0;
+      max-width: 70ch;
+    }
+
+    .mobile-index {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .section-layout {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .section-sidebar {
+        display: none;
+      }
+
+      .mobile-index {
+        display: block;
+      }
+    }
+  </style>
 </head>
 
 <!--  NAV TODO (intentionally excluded from $items to avoid dead links)
