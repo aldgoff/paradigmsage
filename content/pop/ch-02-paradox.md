@@ -6,10 +6,10 @@ date: "2026-01-12"
 documents:
   discourse:
     title: "Self-Reference"
-    version: "10"
+    version: "12"
   chapter:
     title: "Paradox"
-    version: "14"
+    version: "16"
 params:
   role: "ch"
   nickname: "Ch 2 - Paradox"
@@ -25,23 +25,23 @@ params:
   violating assumptions we were absolutely certain of.
   It is the ultimate revealer of paradigm barriers.
 
-  A first attack was achieved last century by G. Spencer-Browns in his seminal work, *The Laws of Form* 
-  where he solved the logical paradox problem by introducing **imaginary truthvalues**.
+  A first attack was achieved last century by G. Spencer-Brown in his seminal work, *Laws of Form* 
+  where he addressed the logical paradox problem by introducing **imaginary truthvalues**.
   Their applicability to quantum systems is one of the theses of this work.
 
 ## Primary Docs
   **Paradigm Discourse:**  
-  <a href="/assets/pop/act1/PD02-SelfReference_11.pdf" target="_blank" rel="noopener">
+  <a href="/assets/pop/act1/PD02-SelfReference_12.pdf" target="_blank" rel="noopener">
     Open the *Self-Reference* discourse in the next tab
   </a>
 
   **Technical Chapter:**  
-  <a href="/assets/pop/act1/Ch02-Paradox_15.pdf" target="_blank" rel="noopener">
+  <a href="/assets/pop/act1/Ch02-Paradox_16.pdf" target="_blank" rel="noopener">
     Open the *Paradox* chapter in the next tab
   </a>
 
 ## Significance
-  Boolean and Imaginary truthvalues form cojugate bases for logic.
+  Boolean and Imaginary truthvalues form conjugate bases for logic.
   Can that property be exploited to understand conjugate bases in quantum physics?
   Logic and quantum theory may share structural constraints, not just metaphors.
   Thus, the title of this book, *The Paradigm of Paradox*.
