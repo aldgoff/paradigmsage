@@ -4,7 +4,7 @@ title: "The Paradigm of Paradox"
 
 This is a serialization of a book in progress.
 *The Paradigm of Paradox* is an investigation into self-reference as the key to the quantum measurement problem.
-Expected cadence is semi-monthly, subject to research progress.
+Expected cadence is twice monthly, subject to research progress.
 
 Preceding each technical chapter is a *Paradigm Discourse* — a short, fictional story
 featuring recurring allegorical characters. 

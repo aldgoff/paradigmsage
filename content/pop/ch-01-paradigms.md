@@ -9,7 +9,7 @@ documents:
     version: "15"
   chapter:
     title: "Paradigms"
-    version: "18"
+    version: "21"
 params:
   role: "ch"
   nickname: "Ch 1 - Paradigms"
@@ -34,7 +34,7 @@ params:
   </a>
 
   **Technical Chapter:**  
-  <a href="/assets/pop/act1/Ch01-Paradigms_20.pdf" target="_blank" rel="noopener">
+  <a href="/assets/pop/act1/Ch01-Paradigms_21.pdf" target="_blank" rel="noopener">
     Open the *Paradigms* chapter in the next tab
   </a>
 
