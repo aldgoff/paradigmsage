@@ -689,10 +689,13 @@
 │   │   │   ├── act1
 │   │   │   │   ├── Ch01-Paradigms_18.pdf
 │   │   │   │   ├── Ch01-Paradigms_20.pdf
+│   │   │   │   ├── Ch01-Paradigms_21.pdf
 │   │   │   │   ├── Ch02-Paradox_14.pdf
 │   │   │   │   ├── Ch02-Paradox_15.pdf
+│   │   │   │   ├── Ch02-Paradox_16.pdf
 │   │   │   │   ├── Ch03-Relativity_11.pdf
 │   │   │   │   ├── Ch03-Relativity_12.pdf
+│   │   │   │   ├── Ch03-Relativity_13.pdf
 │   │   │   │   ├── Ch04-QM_11.pdf
 │   │   │   │   ├── Ch04-QM_12.pdf
 │   │   │   │   ├── Ch05-Uncertainty_07.pdf
@@ -707,12 +710,15 @@
 │   │   │   │   ├── Ch09-R&D_07.pdf
 │   │   │   │   ├── Obsolete
 │   │   │   │   │   ├── Ch01-Paradigms_19.pdf
-│   │   │   │   │   └── Ch01-Paradigms_19a.pdf
-│   │   │   │   ├── PD01 Boxes_15.pdf
+│   │   │   │   │   ├── Ch01-Paradigms_19a.pdf
+│   │   │   │   │   ├── PD01-Boxes_15.pdf
+│   │   │   │   │   └── PD02-SelfReference_10.pdf
 │   │   │   │   ├── PD01-Boxes_14.pdf
-│   │   │   │   ├── PD02-SelfReference_10.pdf
+│   │   │   │   ├── PD01-Boxes_15.pdf
 │   │   │   │   ├── PD02-SelfReference_11.pdf
+│   │   │   │   ├── PD02-SelfReference_12.pdf
 │   │   │   │   ├── PD03-Causality_11.pdf
+│   │   │   │   ├── PD03-Causality_12.pdf
 │   │   │   │   ├── PD04-FirmColor_09.pdf
 │   │   │   │   ├── PD05-Ignoring_11.pdf
 │   │   │   │   ├── PD06-CrestValley_04.pdf
@@ -795,4 +801,4 @@
 │           └── poc.js
 └── themes
 
-136 directories, 659 files
+136 directories, 665 files
